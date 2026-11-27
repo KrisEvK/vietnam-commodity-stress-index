@@ -10,10 +10,13 @@ __pycache__/
 env/
 *.env
 
-# Data files (raw and heavy downloads)
+# Data directories and archives (local-only, not committed)
+Data/
+data/
+SSI/
 *.zip
+*.rar
 *.tar.gz
-data/raw/
 output/
 
 # Operating System files
