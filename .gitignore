@@ -1,0 +1,30 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+*.env
+
+# Data directories and archives (local-only, not committed)
+Data/
+data/
+SSI/
+*.zip
+*.rar
+*.tar.gz
+output/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment and secret files
+.env
+secrets.toml
